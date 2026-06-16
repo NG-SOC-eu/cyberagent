@@ -1,0 +1,12 @@
+# QA Agent for Cyber Range (v14) — Python dependencies
+# Install with:  pip install -r requirements.txt
+#
+# You also need (NOT pip packages):
+#   - Ollama installed and running   ->  https://ollama.com/download
+#   - The model downloaded           ->  ollama pull llama3.2:1b
+#
+# Note: in "attach" mode (connecting to your Chrome) you do NOT need to run
+# "playwright install chromium".
+
+playwright>=1.40.0
+ollama>=0.3.0
