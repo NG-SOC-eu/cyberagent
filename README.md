@@ -194,7 +194,13 @@ In `qa_results/`: `report_qa.json` (passed/failed, steps, times) and
 
 ---
 
-## 11. Common problems
+## 11. Screenshot
+
+![Screenshot](./screenshot.png)
+
+---
+
+## 12. Common problems
 
 | Symptom | Cause / fix |
 | --- | --- |
@@ -210,7 +216,7 @@ In `qa_results/`: `report_qa.json` (passed/failed, steps, times) and
 
 ---
 
-## 12. Scope reminder
+## 13. Scope reminder
 
 A tool for **your own** cyber range, in a controlled and authorised environment.
 The agent acts within your session and delegates the reasoning to the local
